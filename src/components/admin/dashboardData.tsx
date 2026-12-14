@@ -159,7 +159,7 @@ export function useDashboardData(deps: AdminPanelCore) {
     ];
   };
 
-  const PIE_COLORS = ['#34d399', '#f59e0b', '#38bdf8'];
+  const PIE_COLORS = ['#557ca5', '#f59e0b', '#253746'];
 
   // Computed once per render (the JSX reads it in a dozen places).
   const dashStats = getDashboardStats();

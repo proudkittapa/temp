@@ -18,6 +18,19 @@ Entry format:
 
 ---
 
+## 2026-12-14 — Brand colours: Direction 1 (navy, sky blue, lime)
+
+- **Who:** Claude Code, session https://claude.ai/code/session_01XDLgFVCg4iMYeu1EqarqcQ, requested by the owner ("change the color to match direction 1", branding summary image)
+- **Commit(s):** this commit (on `main`)
+- **Changed:**
+  - `src/index.css`: Tailwind v4 `@theme` redefines `emerald` as the Skytone Blue scale (#557CA5 at 500), `slate` as a navy-tinted grey scale (#253746 UK Blue at 900, #F3F5F2 off-white at 50, #BEC2C3 grey at 300) and `lime` as the Electric Lime accent (#DDFD80 at 300). Class names in the code stay the same, so every screen follows. Hex values were read from the image; replace them there if the designer sends exact codes.
+  - Lime only on navy (too light on white): header logo is navy with a lime dot (`App.tsx`), guest banner sign-in button is lime with navy text and lime shield icons (`AccountBox.tsx`).
+  - Chart colours in the dashboard (`DashboardTab.tsx`, `dashboardData.tsx`) and one hard-coded heading colour (`PickSlotsStep.tsx`) moved to the new palette. LINE green (#06C755) kept: it is LINE's own brand.
+- **Verified:** tsc, vite build; screenshots of the booking page at desktop and phone width.
+- **Not done / follow-ups:** green used to mean "available / success" in places; it is now blue. Amber (peak price, warnings) and rose (booked, errors) unchanged.
+
+---
+
 ## 2026-11-16 — Test hosting on Render (one free service)
 
 - **Who:** Claude Code (Opus 5.5), session https://claude.ai/code/session_01XQcPofjWpD4MF3bFSh4wPo, requested by the owner ("can u host it for me" - chose Render free; their one free Render database is in use until 20 Nov)

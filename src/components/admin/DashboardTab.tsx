@@ -126,12 +126,12 @@ export default function DashboardTab() {
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={getRevenueChartData()}>
                 <CartesianGrid strokeDasharray="3 3" vertical={false} />
-                <XAxis dataKey="name" fontSize={11} stroke="#64748b" />
-                <YAxis fontSize={11} stroke="#64748b" />
+                <XAxis dataKey="name" fontSize={11} stroke="#66717c" />
+                <YAxis fontSize={11} stroke="#66717c" />
                 <Tooltip />
                 <Legend wrapperStyle={{ fontSize: 10 }} />
-                <Bar dataKey="รายได้ค่าคอร์ท" fill="#15803d" radius={[4, 4, 0, 0]} />
-                <Bar dataKey="รายได้เครื่องดื่ม/เช่าแร็ก" fill="#38bdf8" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="รายได้ค่าคอร์ท" fill="#557ca5" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="รายได้เครื่องดื่ม/เช่าแร็ก" fill="#253746" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -197,8 +197,8 @@ export default function DashboardTab() {
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={getDayCapacityChartData()}>
               <CartesianGrid strokeDasharray="3 3" vertical={false} />
-              <XAxis dataKey="hourName" fontSize={11} stroke="#64748b" />
-              <YAxis fontSize={11} stroke="#64748b" />
+              <XAxis dataKey="hourName" fontSize={11} stroke="#66717c" />
+              <YAxis fontSize={11} stroke="#66717c" />
               <Tooltip />
               <Line type="monotone" dataKey="เฉลี่ยอัตรา (%)" stroke="#eab308" strokeWidth={3} dot={{ r: 5 }} activeDot={{ r: 8 }} />
             </LineChart>

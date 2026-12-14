@@ -272,7 +272,7 @@ export default function AccountBox() {
           )}
           <div className="flex flex-col sm:flex-row sm:items-center gap-3">
             <div className="flex items-start gap-3 flex-1 min-w-0">
-              <Shield className="h-5 w-5 text-emerald-500 shrink-0 mt-0.5" />
+              <Shield className="h-5 w-5 text-lime-300 shrink-0 mt-0.5" />
               <div>
                 <p className="text-sm font-bold text-slate-100">เลือกเวลาได้เลย ไม่ต้องเข้าสู่ระบบก่อน</p>
                 <p className="text-xs text-slate-400 mt-0.5">เข้าสู่ระบบตอนกดจอง · สมาชิกได้ราคาส่วนลดและสะสมแต้ม</p>
@@ -280,7 +280,7 @@ export default function AccountBox() {
             </div>
             <div className="flex gap-2 shrink-0">
               <button type="button" id="btn-open-login" onClick={() => openAuth('login')}
-                className="flex-1 sm:flex-none bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold min-h-[40px] px-4 rounded-lg transition">
+                className="flex-1 sm:flex-none bg-lime-300 hover:bg-lime-200 text-slate-900 text-xs font-bold min-h-[40px] px-4 rounded-lg transition">
                 เข้าสู่ระบบ
               </button>
               <button type="button" id="btn-open-register" onClick={() => openAuth('register')}
@@ -302,7 +302,7 @@ export default function AccountBox() {
         <div className="p-5 md:p-6">
           <div className="flex items-start justify-between gap-3 border-b border-slate-800 pb-3 mb-4">
             <div className="flex items-start gap-2">
-              <Shield className="h-5 w-5 text-emerald-500 shrink-0" />
+              <Shield className="h-5 w-5 text-lime-300 shrink-0" />
               <div>
                 <h3 className="text-sm font-bold text-slate-100">เข้าสู่ระบบ / สมัครสมาชิก</h3>
                 <p id="auth-pending-note" className="text-xs text-slate-400 mt-1 leading-normal">

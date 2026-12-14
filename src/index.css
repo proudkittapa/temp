@@ -1,1 +1,50 @@
 @import "tailwindcss";
+
+/*
+ * Brand colours: "Direction 1" from the branding summary (owner, 2026-12-14).
+ *   Skytone Blue  #557CA5  -> emerald-500 (the app's main colour: buttons, selected, links)
+ *   UK Blue       #253746  -> slate-900   (headings, dark bars)
+ *   Off-white     #F3F5F2  -> slate-50    (page and panel backgrounds)
+ *   Light Grey    #BEC2C3  -> slate-300   (borders, dividers)
+ *   Electric Lime #DDFD80  -> lime-300    (accent on dark backgrounds only: logo, sign-in)
+ * The code keeps the Tailwind names (emerald, slate, lime) so every screen
+ * changes from this one place. Lime is too light for text on white; use it
+ * on navy, or with navy text on top.
+ */
+@theme {
+  --color-emerald-50: #f1f5fa;
+  --color-emerald-100: #e0e9f3;
+  --color-emerald-200: #c4d4e7;
+  --color-emerald-300: #9bb5d4;
+  --color-emerald-400: #7397c0;
+  --color-emerald-500: #557ca5;
+  --color-emerald-600: #476a90;
+  --color-emerald-700: #3b5878;
+  --color-emerald-800: #324a63;
+  --color-emerald-900: #2a3e52;
+  --color-emerald-950: #1b2836;
+
+  --color-slate-50: #f3f5f2;
+  --color-slate-100: #e8ebeb;
+  --color-slate-200: #d7dbdd;
+  --color-slate-300: #bec2c3;
+  --color-slate-400: #8f979e;
+  --color-slate-500: #66717c;
+  --color-slate-600: #4c5865;
+  --color-slate-700: #3a4755;
+  --color-slate-800: #2e3d4c;
+  --color-slate-900: #253746;
+  --color-slate-950: #18242f;
+
+  --color-lime-50: #faffe8;
+  --color-lime-100: #f2ffc7;
+  --color-lime-200: #e8fea3;
+  --color-lime-300: #ddfd80;
+  --color-lime-400: #ccf55a;
+  --color-lime-500: #b3de36;
+  --color-lime-600: #8db21f;
+  --color-lime-700: #6a8718;
+  --color-lime-800: #536a18;
+  --color-lime-900: #455819;
+  --color-lime-950: #253109;
+}

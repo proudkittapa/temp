@@ -157,7 +157,7 @@ export default function PickSlotsStep() {
                   {courts.filter(c => c.type === selectedType).map((court) => (
                     <tr key={court.id} className="hover:bg-slate-50/55 transition-colors">
                       {/* Court Title Left sticky column */}
-                      <td className="p-3 font-bold text-[#0f172a] bg-slate-50 sticky left-0 z-10 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.1)] border-r border-slate-200">
+                      <td className="p-3 font-bold text-slate-900 bg-slate-50 sticky left-0 z-10 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.1)] border-r border-slate-200">
                         <div className="flex flex-col">
                           <span className="text-[11px] font-black">{court.name}</span>
                           {court.offPeakOnly && (

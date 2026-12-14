@@ -145,13 +145,13 @@ export default function App() {
           
           {/* Logo Brand */}
           <div className="flex items-center gap-2.5">
-            <div className="h-10 w-10 rounded-xl bg-gradient-to-tr from-emerald-800 to-emerald-600 flex items-center justify-center text-white shadow-md shadow-emerald-700/10 shrink-0">
-              <span className="font-sans font-black text-sm tracking-widest leading-none">SS</span>
+            <div className="h-10 w-10 rounded-xl bg-slate-900 flex items-center justify-center text-white shadow-md shadow-slate-900/10 shrink-0">
+              <span className="font-sans font-black text-sm tracking-widest leading-none">SS<span className="text-lime-300">.</span></span>
             </div>
             <div>
               <h1 id="brand-title" className="text-sm font-black text-slate-900 tracking-tight flex items-center gap-1 leading-none">
                 {BRAND_NAME}
-                <Sparkles className="h-4 w-4 text-amber-500 fill-amber-500" />
+                <Sparkles className="h-4 w-4 text-lime-600 fill-lime-300" />
               </h1>
               <p className="text-[10px] text-slate-500 font-medium mt-0.5">จองสนามแบดมินตัน • บาสเกตบอล • พิกเคิลบอล • ห้องประชุม</p>
             </div>
